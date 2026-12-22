@@ -221,7 +221,7 @@ html { background: #0a0a0a; }
     color: transparent; background: linear-gradient(170deg, #FFC4B8 8%, #E5322D 48%, #8A1414 95%); -webkit-background-clip: text; background-clip: text;
 }
 .o-so-them { margin-top: auto !important; padding-top: 24px; }
-.o-so-nen { position: absolute; top: 0; right: -6%; z-index: -2; width: 80%; height: 100%; object-fit: cover; object-position: 60% 28%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 38%); mask-image: linear-gradient(90deg, transparent, #000 38%); transition: transform 1s var(--em); }
+.o-so-nen { position: absolute; top: 0; right: -6%; z-index: -2; width: 80%; height: 100%; object-fit: cover; object-position: 58% 30%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 38%); mask-image: linear-gradient(90deg, transparent, #000 38%); transition: transform 1s var(--em); }
 .o-nam:hover .o-so-nen { transform: scale(1.05); }
 .o-nam::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(10, 10, 10, .85) 12%, rgba(10, 10, 10, .2) 55%, rgba(10, 10, 10, 0)), linear-gradient(rgba(229, 50, 45, .16), rgba(229, 50, 45, .16)); }
 .o-nam { justify-content: flex-end; }

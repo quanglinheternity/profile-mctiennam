@@ -13,6 +13,7 @@
 }
 
 h1,
+.h1,
 h2,
 h3,
 h4,
@@ -105,7 +106,8 @@ body {
         font-size: 2rem !important;
     }
 
-    h1 {
+    h1,
+    .h1:not([class*="display-"]) {
         font-size: 1.8rem !important;
     }
 
@@ -385,8 +387,11 @@ body {
 }
 
 .title .title-left h1,
+.title .title-left .h1,
 .title .title-center h1,
-.title .title-right h1 {
+.title .title-center .h1,
+.title .title-right h1,
+.title .title-right .h1 {
     border-bottom: 1px solid var(--bs-white);
 }
 
