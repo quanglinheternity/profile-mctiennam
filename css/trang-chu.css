@@ -217,7 +217,7 @@ html { background: #0a0a0a; }
 .o-so dd { margin: 0; }
 .o-so dt + dd {
     order: -1; margin-bottom: 10px; padding-right: .06em; width: max-content;
-    font: 700 clamp(5rem, 9vw, 8rem)/1 'Playfair Display', serif; letter-spacing: -.03em; font-variant-numeric: lining-nums tabular-nums;
+    font: 700 clamp(4.5rem, 7.4vw, 6.8rem)/1 'Playfair Display', serif; letter-spacing: -.03em; font-variant-numeric: lining-nums tabular-nums;
     color: transparent; background: linear-gradient(170deg, #FFC4B8 8%, #E5322D 48%, #8A1414 95%); -webkit-background-clip: text; background-clip: text;
 }
 .o-so-them { margin-top: auto !important; padding-top: 24px; }
@@ -239,6 +239,7 @@ html { background: #0a0a0a; }
 @media (max-width: 600px) {
     .so-lieu { grid-template-columns: 1fr; gap: 14px; }
     .o-so { min-height: 0; padding: 22px; }
+    .o-so:not(.o-nam) dt + dd { font-size: 5rem; }
     .o-nam { min-height: 300px; }
 }
 @media (prefers-reduced-motion: reduce) { .o-so, .o-so-nen { transition: none; } .o-so:hover, .o-nam:hover .o-so-nen { transform: none; } }
