@@ -46,14 +46,18 @@
 
 
     // Testimonials carousel
+    var dungYen = $('.testimonial-carousel').data('dung-yen') === true;
     $('.testimonial-carousel').owlCarousel({
-        autoplay: !giamChuyenDong,
+        autoplay: !giamChuyenDong && !dungYen,
         smartSpeed: 1000,
+        dotsSpeed: 400,
+        animateOut: dungYen && !giamChuyenDong ? 'fadeOut' : false,
+        animateIn: dungYen && !giamChuyenDong ? 'fadeIn' : false,
         loop: true,
-        nav: false,
         dots: true,
         items: 1,
         dotsData: true,
+        dotsContainer: $('.testimonial-carousel').data('cho-logo') || false,
     });
 
 
@@ -66,26 +70,12 @@
     }
 
 
-    // Trình chiếu đầu trang không tự chạy khi giảm chuyển động
-    var hero = document.getElementById('header-carousel');
-    if (hero && giamChuyenDong) {
-        hero.removeAttribute('data-bs-ride');
-    }
-
-
     // Nút dừng / chạy tiếp
     $('.nut-dung').click(function () {
-        var laHero = $(this).data('dung') === 'hero';
         var dung = $(this).attr('aria-pressed') !== 'true';
         $(this).attr('aria-pressed', String(dung))
             .find('i').toggleClass('bi-pause-fill', !dung).toggleClass('bi-play-fill', dung);
-        if (laHero) {
-            var carousel = bootstrap.Carousel.getInstance(hero) || new bootstrap.Carousel(hero);
-            carousel[dung ? 'pause' : 'cycle']();
-            $(hero).toggleClass('tam-dung', dung);
-        } else {
-            daiLogo.toggleClass('tam-dung', dung);
-        }
+        daiLogo.toggleClass('tam-dung', dung);
     });
 
 
@@ -112,6 +102,22 @@
         if (e.key === 'Enter') {
             moHopLienHe();
         }
+    });
+
+    // Sao chép số điện thoại trong hộp liên hệ
+    $('.lh-chep').click(function () {
+        var nut = $(this), so = document.querySelector('.lh-so-chu');
+        function chonSo() {
+            getSelection().selectAllChildren(so);
+        }
+        if (!navigator.clipboard) {
+            chonSo();
+            return;
+        }
+        navigator.clipboard.writeText(nut.data('so').toString().padStart(10, '0')).then(function () {
+            nut.text('Đã chép');
+            setTimeout(function () { nut.text('Sao chép'); }, 2000);
+        }, chonSo);
     });
 
 })(jQuery);

@@ -31,7 +31,7 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style.css?v=d8c125e8" rel="stylesheet">
 </head>
 
 <body>
@@ -107,7 +107,7 @@
                 <div class="row g-0 align-items-center">
                     <div class="col-md-5">
                         <div class="service-img p-5 wow fadeInRight" data-wow-delay="0.2s">
-                            <img class="img-fluid rounded-circle" src="img/service-1.webp" alt="" width="800" height="800" loading="lazy">
+                            <img class="img-fluid rounded-circle" src="img/dv-teambuilding.webp" alt="MC Tiến Nam dẫn team building" width="900" height="900" loading="lazy">
                         </div>
                     </div>
                     <div class="col-md-7">
@@ -127,7 +127,7 @@
                 <div class="row g-0 align-items-center">
                     <div class="col-md-5 order-md-1 text-md-end">
                         <div class="service-img p-5 wow fadeInLeft" data-wow-delay="0.2s">
-                            <img class="img-fluid rounded-circle" src="img/service-2.webp" alt="" width="800" height="800" loading="lazy">
+                            <img class="img-fluid rounded-circle" src="img/dv-doanh-nghiep.webp" alt="MC Tiến Nam dẫn sự kiện doanh nghiệp" width="900" height="900" loading="lazy">
                         </div>
                     </div>
                     <div class="col-md-7">
@@ -146,7 +146,7 @@
                 <div class="row g-0 align-items-center">
                     <div class="col-md-5">
                         <div class="service-img p-5 wow fadeInRight" data-wow-delay="0.2s">
-                            <img class="img-fluid rounded-circle" src="img/service-3.webp" alt="" width="800" height="800" loading="lazy">
+                            <img class="img-fluid rounded-circle" src="img/dv-gala.webp" alt="MC Tiến Nam dẫn year end party" width="900" height="900" loading="lazy">
                         </div>
                     </div>
                     <div class="col-md-7">
@@ -361,31 +361,28 @@
 
     <!-- Booking Modal -->
     <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content bg-dark text-white border-primary">
+        <div class="modal-dialog modal-dialog-centered hop-lh">
+            <div class="modal-content">
                 <div class="modal-header border-0">
-                    <h5 class="modal-title text-primary text-uppercase" id="bookingModalLabel">Thông Tin Liên Hệ</h5>
+                    <h5 class="modal-title" id="bookingModalLabel">Liên hệ Tiến Nam</h5>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
-                        aria-label="Close"></button>
+                        aria-label="Đóng"></button>
                 </div>
                 <div class="modal-body">
-                    <p class="mb-4">Vui lòng liên hệ qua các kênh dưới đây để nhận tư vấn kịch bản và báo giá chi tiết,
-                        hoặc truy cập trang <strong>Liên Hệ</strong> để để lại lời nhắn.</p>
-                    <ul class="list-unstyled mb-0 ms-3 lh-lg">
-                        <li><i class="fa fa-phone-alt text-primary me-3"></i><a class="text-white text-decoration-none"
-                                href="tel:0989832923">0989 832 923 (Zalo/Viber)</a></li>
-                        <li><i class="fa fa-envelope text-primary me-3"></i><a class="text-white text-decoration-none"
-                                href="mailto:nguyentiennam1407@gmail.com">nguyentiennam1407@gmail.com</a></li>
-                        <li><i class="fab fa-facebook-f text-primary me-3"></i><a
-                                class="text-white text-decoration-none" target="_blank"
-                                href="https://www.facebook.com/tiennam.nguyen.1213">Facebook Tiến Nam</a></li>
-                        <li><i class="fab fa-youtube text-primary me-3"></i><a class="text-white text-decoration-none"
-                                target="_blank" href="https://www.youtube.com/@mctiennam">YouTube Tiến Nam</a></li>
-                    </ul>
-                </div>
-                <div class="modal-footer border-0">
-                    <button type="button" class="btn btn-secondary border-2" data-bs-dismiss="modal">Đóng</button>
-                    <a href="contact.html" class="btn btn-primary border-2">Đến Trang Liên Hệ</a>
+                    <div class="lh-so">
+                        <span class="lh-so-chu">0989 832 923</span>
+                        <button type="button" class="lh-chep" data-so="0989832923" aria-live="polite">Sao chép</button>
+                    </div>
+                    <div class="lh-chinh">
+                        <a class="lh-nut lh-goi" href="tel:0989832923"><i class="fa-solid fa-phone" aria-hidden="true"></i>Gọi ngay</a>
+                        <a class="lh-nut lh-zalo" href="https://zalo.me/0989832923" target="_blank" rel="noopener"><span class="lh-zalo-dau" aria-hidden="true">Zalo</span>Nhắn Zalo</a>
+                    </div>
+                    <div class="lh-phu">
+                        <a class="lh-o lh-o-dai" href="mailto:nguyentiennam1407@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Gửi email<small>nguyentiennam1407@gmail.com</small></span></a>
+                        <a class="lh-o" href="https://www.facebook.com/tiennam.nguyen.1213" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i><span>Facebook</span></a>
+                        <a class="lh-o" href="https://www.youtube.com/@mctiennam" target="_blank" rel="noopener"><i class="fa-brands fa-youtube" aria-hidden="true"></i><span>YouTube</span></a>
+                    </div>
+                    <a class="lh-loi-nhan" href="contact.html">Để lại lời nhắn trên trang Liên Hệ</a>
                 </div>
             </div>
         </div>
@@ -406,7 +403,7 @@
     <script src="lib/lightbox/js/lightbox.min.js"></script>
 
     <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=794ffd41"></script>
 </body>
 
 </html>
